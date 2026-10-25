@@ -1,0 +1,40 @@
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Django and local databases
+db.sqlite3
+db.sqlite3-journal
+media/
+private_uploads/
+staticfiles/
+
+# Node.js and Next.js
+node_modules/
+.next/
+out/
+dist/
+coverage/
+npm-debug.log*
+
+# Editor and operating system files
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
